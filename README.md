@@ -50,8 +50,6 @@ Insight utama:
 ### Output
 - Daftar rekomendasi pizza dengan bahan yang mirip
 
-📌 Sistem ini tidak memerlukan rating pengguna.
-
 ## Prediksi Penjualan Harian
 ### Formulasi Masalah
 Awalnya prediksi dilakukan per pizza per hari, namun menghasilkan noise tinggi.
